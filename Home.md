@@ -7,3 +7,10 @@ Welcome to the ProjectET wiki!
 * Dialogen
 * Impressie van omgeving
 
+
+## ALGEMEEN:
+
+* Komende Maandag markt
+* Woensdag proefdocument
+* 28ste deadline documentatie
+
