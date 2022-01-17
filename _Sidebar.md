@@ -5,7 +5,7 @@
 
 ## Deelvragen
 * Hoe sluit je een VR (Quest 1) aan op de laptop
-* Hoe kun je je VR applicatie testen op de VR
+* [Hoe kun je je VR applicatie testen op de VR](https://github.com/MartijnvdLans/ProjectET/wiki/Hoe-test-je-je-app-op-de-VR)
 * Hoe kan ik bewegen in VR?
 * Hoe kan ik objecten vast pakken in VR?
 * Hoe maak ik een dialoog in VR?
