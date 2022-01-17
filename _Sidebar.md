@@ -2,6 +2,7 @@
 
 ## Inleiding
 * [Inleiding](https://github.com/MartijnvdLans/ProjectET/wiki)
+* Scenario
 
 ## Deelvragen
 * Hoe sluit je een VR (Quest 1) aan op de laptop
@@ -14,3 +15,8 @@
 ## Het prototype
 
 # Design Rationale
+
+* Inleiding
+* Technische conclusies VR
+* Prototype
+
