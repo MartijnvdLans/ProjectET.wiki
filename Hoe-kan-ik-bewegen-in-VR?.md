@@ -257,3 +257,10 @@ public class ContinuousMovement : MonoBehaviour
 }
 
 ```
+
+## Stap 4: Draaien (en Teleporteren)
+Nu dat je camera, lopen, zwaartekracht en character goed staan zit er nog maar 1 ding op. Zorgen dat je character kan (teleporten en) draaien met de rechter joystick. Gelukkig is dit enorm makkelijk, omdat Unity dit mee heeft geleverd in de XR Rig
+
+Om te draaien moeten we een component toevoegen aan de VR Rig, namelijk Snap Turn Provider (Device-Based). Bij controllers moet **size** op **1** en **Element 0** op **Right Controller**. **Activation Timeout** Moet op **0.2** Om sneller te kunnen daaien.
+
+<img src="https://github.com/MartijnvdLans/ProjectET/blob/main/Movement-1.png?raw=true" WIDTH="300px"
