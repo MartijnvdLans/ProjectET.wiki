@@ -12,6 +12,7 @@ Sphere Collider. Verander niks.
 
 <img src="https://github.com/MartijnvdLans/ProjectET/blob/main/Objects-2.png?raw=true" WIDTH="100%">
 
+
 XR Grab Interactable. Verander wederom niks.
 
 <img src="https://github.com/MartijnvdLans/ProjectET/blob/main/Objects-3.png?raw=true" WIDTH="100%">
