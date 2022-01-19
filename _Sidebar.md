@@ -13,6 +13,9 @@
 * Hoe kan ik geluid afspelen in Unity?
 
 ## Het prototype
+* Lesplan
+* Het (VR) prototype
+* User interfaces
 
 # Design Rationale
 
