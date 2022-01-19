@@ -12,8 +12,8 @@
 * Hoe kan ik geluid afspelen in Unity?
 
 ## Het prototype
-* Lesplan
-* Het (VR) prototype
+* [Lesplan](https://github.com/MartijnvdLans/ProjectET/wiki/Lesplan)
+* Het prototype
 * User interfaces
 
 # Design Rationale
