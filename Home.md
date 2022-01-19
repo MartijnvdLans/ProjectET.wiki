@@ -8,6 +8,9 @@ AR Learn is een virtual reality app om talen mee te leren. We zijn al bekend met
 
 Met AR Learn wil ik een wereld creeëren waar je met niks begint. Helemaal niks, een witte wereld, waar 1 NPC staat. Naar mate je meer lessen volgt komen er meer objecten in je wereld te staan en zo bouw je je eigen wereld op. Heb je zojuist geleerd wat het woord voor school is? Dan komt er school in jou wereld te staan.
 
+<img src="https://github.com/MartijnvdLans/ProjectET/blob/main/Artboard%201.png?raw=true" WIDTH="300px"><img src="https://github.com/MartijnvdLans/ProjectET/blob/main/Artboard%203.png?raw=true" WIDTH="300px">
+
+
 AR Learn is een concept dat door middel van progressie en rewards je aandacht er bij houd.
 
 ## Scenario
