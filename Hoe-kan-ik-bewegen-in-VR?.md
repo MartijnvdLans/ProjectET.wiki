@@ -30,7 +30,7 @@ public class ContinuousMovement : MonoBehaviour
 
 ```
 
-Als je nu bij de componenten kijkt zie je "**Input Source**" staan. verander deze naar Left Hand.
+Als je nu bij de componenten kijkt zie je "**Input Source**" staan. verander deze naar Left Hand. Dit doe je om aan te geven dat je met je linker joystick wilt gaan lopen, zoals gebruikelijk is in VR.
 
 Volg nu de volgende code toe:
 
