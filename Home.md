@@ -19,8 +19,6 @@ Je bent een student op het HBO en wilt graag een half jaar studeren in het buite
 
 ## TO DO:
 
-* Scenario uitschrijven voor de markt
-* Lopen in VR
 * Dialogen
 * Impressie van omgeving
 
