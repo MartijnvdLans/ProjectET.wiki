@@ -1,6 +1,6 @@
 In VR zijn er verschllende manieren om te bewegen. zo heb je teleporteren en lopen met de joystick. Ik ga proberen doormiddel van een tutorial beide er in te verwerken.
 
-## Code
+## Stap 1: Lopen
 Om te beginnen moet je een script toevoegen door middel van add component in de "VR Rig". Vervolgens moet je de volgende code toevoegen:
 
 ```c
@@ -73,3 +73,7 @@ public class ContinuousMovement : MonoBehaviour
 ```
 
 Vervolgens ga je terug naar Unity en voeg je de component "**Character Controller" toe. Optioneel voor kleine verbetering in de speelstijl zet je **center** op **0, 1, 0** en **Radius** op **0.15**
+
+Het is nu mogelijk om te lopen met je linker joystick!
+
+## Stap 2: Teleporteren / Draaien
