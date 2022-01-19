@@ -72,4 +72,4 @@ public class ContinuousMovement : MonoBehaviour
 
 ```
 
-Vervolgend ga je terug naar Unity en voeg je de component "**Character Controller" toe. Optioneel voor kleine verbetering in de speelstijl zet je **center** op **0, 1, 0** en **Radius** op **0.15**
+Vervolgens ga je terug naar Unity en voeg je de component "**Character Controller" toe. Optioneel voor kleine verbetering in de speelstijl zet je **center** op **0, 1, 0** en **Radius** op **0.15**
