@@ -30,4 +30,44 @@ public class ContinuousMovement : MonoBehaviour
 
 ```
 
-Als je nu bij de componenten kijkt zie je "**Input Source**" staan. verander deze naar Left Hand
+Als je nu bij de componenten kijkt zie je "**Input Source**" staan. verander deze naar Left Hand.
+
+Volg nu de volgende code toe:
+
+```c
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.XR;
+using UnityEngine.XR.Interaction.Toolkit;
+
+public class ContinuousMovement : MonoBehaviour
+{
+    public float speed = 1; // ADD THIS LINE
+    public XRNode inputSource;
+    private Vector2 inputAxis; // ADD THIS LINE
+    private CharacterController character; // ADD THIS LINE
+
+    // Start is called before the first frame update
+    void Start()
+    {
+        character = GetComponent<CharacterController>(); // ADD THIS LINE
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        InputDevice device = InputDevices.GetDeviceAtXRNode(inputSource); // ADD THS LINE
+        device.TryGetFeatureValue(CommonUsages.primary2DAxis, out inputAxis); // ADD THIS LINE
+    }
+
+//ADD THIS BLOCK
+    private void FixedUpdate()
+    {
+        Vector3 direction = new Vector3(inputAxis.x, 0, inputAxis.y);
+
+        character.Move(direction * Time.fixedDeltaTime * speed);
+    }
+}
+
+```
