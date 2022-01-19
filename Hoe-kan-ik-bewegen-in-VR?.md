@@ -3,7 +3,7 @@ In VR zijn er verschllende manieren om te bewegen. zo heb je teleporteren en lop
 ## Stap 1: Lopen
 Om te beginnen moet je een script toevoegen door middel van add component in de "VR Rig". Vervolgens moet je de volgende code toevoegen:
 
-```c
+```c#
 
 using System.Collections;
 using System.Collections.Generic;
@@ -34,7 +34,7 @@ Als je nu bij de componenten kijkt zie je "**Input Source**" staan. verander dez
 
 Volg nu de volgende code toe:
 
-```c
+```c#
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -74,6 +74,47 @@ public class ContinuousMovement : MonoBehaviour
 
 Vervolgens ga je terug naar Unity en voeg je de component "**Character Controller" toe. Optioneel voor kleine verbetering in de speelstijl zet je **center** op **0, 1, 0** en **Radius** op **0.15**
 
-Het is nu mogelijk om te lopen met je linker joystick!
+Het is nu mogelijk om te lopen met je linker joystick! Het enige probleem nu is dat je maar 1 richting op loopt. Altijd naar voren vanaf het eerste punt dat je ziet, maar als je je hoofomdraaid wordt naar voren naar achteren. Om dit op te lossen komt er een nieuw stukje code bij:
+
+```c#
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.XR;
+using UnityEngine.XR.Interaction.Toolkit;
+
+public class ContinuousMovement : MonoBehaviour
+{
+    public float speed = 1;
+    public XRNode inputSource;
+
+    private XRRig rig; // ADD THIS LINE
+    private Vector2 inputAxis;
+    private CharacterController character;
+
+    // Start is called before the first frame update
+    void Start()
+    {
+        character = GetComponent<CharacterController>();
+        rig = GetComponent<XRRig>(); // ADD THIS LINE
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        InputDevice device = InputDevices.GetDeviceAtXRNode(inputSource);
+        device.TryGetFeatureValue(CommonUsages.primary2DAxis, out inputAxis);
+    }
+
+    private void FixedUpdate()
+    {
+        Quaternion headYaw = Quaternion.Euler(0, rig.cameraGameObject.transform.eulerAngles.y, 0);  // ADD THIS LINE
+        Vector3 direction = headYaw * new Vector3(inputAxis.x, 0, inputAxis.y);
+
+        character.Move(direction * Time.fixedDeltaTime * speed);
+    }
+}
+
+```
 
 ## Stap 2: Teleporteren / Draaien
