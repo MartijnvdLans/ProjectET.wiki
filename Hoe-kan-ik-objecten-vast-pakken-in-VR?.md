@@ -9,9 +9,11 @@ Aan beide handen die je hebt gemaakt in '_Hoe test je je app op de VR_' voeg je 
 Vervolgens moeten er 2 componenten worden toegevoegd aan het object dat je vast wilt pakken, namelijk:
 
 Sphere Collider. Verander niks.
+
 <img src="https://github.com/MartijnvdLans/ProjectET/blob/main/Objects-2.png?raw=true" WIDTH="500px">
 
 XR Grab Interactable. Verander wederom niks.
+
 <img src="https://github.com/MartijnvdLans/ProjectET/blob/main/Objects-3.png?raw=true" WIDTH="500px">
 
 ## Resultaat
