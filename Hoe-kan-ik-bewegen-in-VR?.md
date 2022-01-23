@@ -264,3 +264,7 @@ Nu dat je camera, lopen, zwaartekracht en character goed staan zit er nog maar 1
 Om te draaien moeten we een component toevoegen aan de VR Rig, namelijk Snap Turn Provider (Device-Based). Bij controllers moet **size** op **1** en **Element 0** op **Right Controller**. **Activation Timeout** Moet op **0.2** Om sneller te kunnen daaien.
 
 <img src="https://github.com/MartijnvdLans/ProjectET/blob/main/Movement-1.png?raw=true" WIDTH="300px">
+
+## Problemen
+
+Op een gegeven moment toen alles werkte paste ik wat dingen aan. Toen ik dit had gedaan liep ik opeens 50 meter in the lucht. Na het zoeken wat het probleem was zag ik dat ik mijn plane had gescaled naar 50, waardoor alles in lengte, breete en hoogte dus ook veranderde.
