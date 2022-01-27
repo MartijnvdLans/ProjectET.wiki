@@ -3,12 +3,15 @@
 ## Inleiding
 * [Inleiding](https://github.com/MartijnvdLans/ProjectET/wiki)
 
-## Deelvragen
+## Onderzoek
+* [Welke apps zijn er op het moment?](https://github.com/MartijnvdLans/ProjectET/wiki/Welke-apps-zijn-er-op-het-moment%3F)
+
+## Technische Deelvragen
 * [Hoe sluit je een VR (Quest 1) aan op de laptop](https://github.com/MartijnvdLans/ProjectET/wiki/Hoe-sluit-je-een-VR-(Quest-1)-aan-op-de-laptop)
 * [Hoe kun je je VR applicatie testen op de VR](https://github.com/MartijnvdLans/ProjectET/wiki/Hoe-test-je-je-app-op-de-VR)
 * [Hoe kan ik bewegen in VR?](https://github.com/MartijnvdLans/ProjectET/wiki/Hoe-kan-ik-bewegen-in-VR%3F)
 * [Hoe kan ik objecten vast pakken in VR?](https://github.com/MartijnvdLans/ProjectET/wiki/Hoe-kan-ik-objecten-vast-pakken-in-VR%3F)
-* Hoe beweeg ik mijn handen in VR?
+* [Hoe beweeg ik mijn handen in VR?](https://github.com/MartijnvdLans/ProjectET/wiki/Hoe-beweeg-ik-mijn-handen-in-VR%3F)
 * ~~Hoe maak ik een dialoog in VR?~~
 * ~~Hoe kan ik geluid afspelen in Unity?~~
 
