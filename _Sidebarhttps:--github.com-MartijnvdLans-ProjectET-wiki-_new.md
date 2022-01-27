@@ -25,4 +25,4 @@
 * Concept
 * Technische conclusies VR
 * Prototype
-* Reflectie
+* [Reflectie](https://github.com/MartijnvdLans/ProjectET/wiki/Reflectie)
