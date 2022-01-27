@@ -14,7 +14,7 @@
 
 ## Het prototype
 * [Lesplan](https://github.com/MartijnvdLans/ProjectET/wiki/Lesplan)
-* Het prototype
+* [Het prototype](https://github.com/MartijnvdLans/ProjectET/wiki/Het-Prototype)
 * User interfaces
 
 # Design Rationale
