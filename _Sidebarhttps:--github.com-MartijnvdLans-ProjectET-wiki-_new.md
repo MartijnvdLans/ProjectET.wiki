@@ -19,9 +19,7 @@
 # Design Rationale
 
 * Inleiding
-* Probleem
-* Doelgroep
-* Concept
+* [Concept](https://github.com/MartijnvdLans/ProjectET/wiki/Het-concept)
 * Technische conclusies VR
 * Prototype
 * [Reflectie](https://github.com/MartijnvdLans/ProjectET/wiki/Reflectie)
