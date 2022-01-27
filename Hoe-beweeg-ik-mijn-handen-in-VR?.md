@@ -135,3 +135,4 @@ public class HandPresence : MonoBehaviour
 
 ```
 
+Dit script zorgt er ook meteen voor dat je handen tevoorschijn komen als de handen van Oculus Hands.
