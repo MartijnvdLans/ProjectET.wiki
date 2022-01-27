@@ -20,6 +20,9 @@
 # Design Rationale
 
 * Inleiding
+* Probleem
+* Doelgroep
+* Concept
 * Technische conclusies VR
 * Prototype
-
+* Reflectie
