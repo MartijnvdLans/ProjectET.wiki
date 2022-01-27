@@ -1,12 +1,12 @@
-# VR LEARN
+＃語学学校 VR (Taalschool VR)
 
 ## Inleiding
-In dit github document beschijf ik het process dat ik heb doorlopen om een VR prototype te maken voor een bedachte app genaamd 'VR Learn' In dit document bespreek ik het idee en de scenario, he process naar de VR App toe (de deelvragen) en laat ik het uiteindelijke prototype zien.
+In dit github document beschijf ik het process dat ik heb doorlopen om een VR prototype te maken voor een bedachte app genaamd '語学学校 VR' In dit document bespreek ik het idee en de scenario, he process naar de VR App toe (de deelvragen) en laat ik het uiteindelijke prototype zien.
 
 ## Het Concept
-VR Learn is een virtual reality app om talen mee te leren. We zijn al bekend met Taal apps in de VR wereld, maar deze zijn heel beperkt. Deze apps laten of video's zien met keuzes of 3d modellen met keuzes.
+Taalschool VR is een virtual reality app om talen mee te leren. We zijn al bekend met Taal apps in de VR wereld, maar deze zijn heel beperkt. Deze apps laten of video's zien met keuzes of 3d modellen met keuzes.
 
-Met VR Learn wil ik een wereld creeëren waar je met niks begint. Helemaal niks, een witte wereld, waar 1 NPC staat. Naar mate je meer lessen volgt komen er meer objecten in je wereld te staan en zo bouw je je eigen wereld op. Heb je zojuist geleerd wat het woord voor school is? Dan komt er school in jou wereld te staan.
+Met Taalschool VR wil ik een wereld creeëren waar je met niks begint. Helemaal niks, een witte wereld, waar 1 NPC staat. Naar mate je meer lessen volgt komen er meer objecten in je wereld te staan en zo bouw je je eigen wereld op. Heb je zojuist geleerd wat het woord voor school is? Dan komt er school in jou wereld te staan.
 
 <img src="https://github.com/MartijnvdLans/ProjectET/blob/main/Artboard%201.png?raw=true" WIDTH="300px"><img src="https://github.com/MartijnvdLans/ProjectET/blob/main/Artboard%203.png?raw=true" WIDTH="300px">
 
