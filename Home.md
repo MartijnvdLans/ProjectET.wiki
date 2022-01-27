@@ -16,3 +16,9 @@ AR Learn is een concept dat door middel van progressie en rewards je aandacht er
 ## Scenario
 
 Je bent een student op het HBO en wilt graag een half jaar studeren in het buitenland (of stage lopen), maar je kent de taal helemaal niet. Om deze taal te leren heb je meerdere mobile applicaties gebruikt, maar dit heeft niet veel zin gehad omdat je je progressie niet goed ziet en het gevoel hebt dat je het voor niks doet. Nu kom je een applicatie tegen die op een VR bril werkt. Met deze app bouw je door middel van lessen je eigen wereld op en je besluit dit een kans te geven.
+
+
+TO DO:
+
+* ~~Hoe maak ik een dialoog in VR?~~
+* ~~Hoe kan ik geluid afspelen in Unity?~~
