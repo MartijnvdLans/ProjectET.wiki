@@ -7,3 +7,5 @@ Het probleem dat ik wil oplossen met mijn app is dat studenten die tussen hun st
 De doelgroep voor dit product zijn studenten die graag een keer willen studeren of een stage volgen in het buitenland.
 
 ## Het concept
+
+<img src="https://github.com/MartijnvdLans/ProjectET/blob/main/Artboard%201.png?raw=true" WIDTH="300px"><img src="https://github.com/MartijnvdLans/ProjectET/blob/main/Artboard%203.png?raw=true" WIDTH="300px">
