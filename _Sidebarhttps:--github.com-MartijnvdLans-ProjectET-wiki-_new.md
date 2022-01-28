@@ -23,6 +23,6 @@
 * [Concept](https://github.com/MartijnvdLans/ProjectET/wiki/Het-concept)
 * [Onderzoek, Deelvragen en Uitkomsten](https://github.com/MartijnvdLans/ProjectET/wiki/Onderzoek,-Deelvragen-en-Uitkomsten)
 * Technische conclusies VR
-* Prototype
+* [Prototype](https://github.com/MartijnvdLans/ProjectET/wiki/Prototype)
 * Conclusie
 * [Reflectie](https://github.com/MartijnvdLans/ProjectET/wiki/Reflectie)
