@@ -12,6 +12,8 @@
 * [Hoe kan ik bewegen in VR?](https://github.com/MartijnvdLans/ProjectET/wiki/Hoe-kan-ik-bewegen-in-VR%3F)
 * [Hoe kan ik objecten vast pakken in VR?](https://github.com/MartijnvdLans/ProjectET/wiki/Hoe-kan-ik-objecten-vast-pakken-in-VR%3F)
 * [Hoe beweeg ik mijn handen in VR?](https://github.com/MartijnvdLans/ProjectET/wiki/Hoe-beweeg-ik-mijn-handen-in-VR%3F)
+* ~~Hoe maak ik een dialoog in VR?~~
+* ~~Hoe kan ik geluid afspelen in Unity?~~
 
 ## Het prototype
 * [Lesplan](https://github.com/MartijnvdLans/ProjectET/wiki/Lesplan)
