@@ -1,4 +1,4 @@
-＃語学学校 VR (Taalschool VR)
+# 語学学校 VR (Taalschool VR)
 
 ## Inleiding
 In dit github document beschijf ik het process dat ik heb doorlopen om een VR prototype te maken voor een bedachte app genaamd '語学学校 VR' In dit document bespreek ik het idee en de scenario, he process naar de VR App toe (de deelvragen) en laat ik het uiteindelijke prototype zien.
