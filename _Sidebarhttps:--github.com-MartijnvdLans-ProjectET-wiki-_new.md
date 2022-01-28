@@ -19,7 +19,7 @@
 
 # Design Rationale
 
-* Inleiding
+* [Inleiding](https://github.com/MartijnvdLans/ProjectET/wiki/Inleiding-Design-Rationale)
 * [Concept](https://github.com/MartijnvdLans/ProjectET/wiki/Het-concept)
 * Onderzoek, Deelvragen en Uitkomsten
 * Technische conclusies VR
