@@ -1,1 +1,1 @@
-blah blah
+In dit document staan de belangrijkste keuzes die ik heb gemaakt tijdens het ontwerpen van mijn VR prototype. In dit document ga ik dan ook concluderen of het probleem dat ik vooraf heb opgesteld wordt opgelost met deze applicatie.
