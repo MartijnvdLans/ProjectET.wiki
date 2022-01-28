@@ -2,6 +2,18 @@
 
 Op de telefoon zijn er 3 goede apps die best bekend zijn. **DuoLingo, Babbel en Busuu**. Deze 3 apps hebben hetzelfde idee. Een les van 5 minuten tot een kwartier waarin je een beetje informatie iedere keer herhaalt. Persoonlijk ben ik er enorm fan van, heb ik ze alle 3 ook geprobeerd, maar is het lastig om het vol te houden.
 
+### DuoLingo
+
+DuoLingo vond ik een hele aparte manier hebben van beginnen met de taal. Je begint net en moet zonder eerdere lessen gokken welke hiragana (あ) pas bij de juiste letter(greep). Na 1 les had ik het eigenlijk ook wel gezien en ben ik verder gegaan met de andere apps die ik kon.
+
+### Busuu
+
+Busuu had een hele fijne opbouw in lessen waar je begon met jezelf voorstellen in ons romijnse alfabet, wat super fijn was om te leren. Waar Busuu net iets beter in was dan Babbel is dat je ook opdrachten maakte die werden beoordeeld door native speakers. Mijn opdrachten werden dan ook nagekeken door Japanners en ik kon juist weer nakijken voor mensen die Nederlands of Engels probeerde te leren.
+
+### Babbel
+
+Had een best logische opbouw en was vergelijkbaar met Busuu. Babbel had alleen een iets onduidelijkere manier van elkaars opdrachten beoordelen. Deze app werd naar mijn idee ook meer gebruikt voor de standaard talen, zoals engels, spaans, frans, italiaans etc.
+
 <img src="https://github.com/MartijnvdLans/ProjectET/blob/main/unnamed.png?raw=true" WIDTH="200px">
 <img src="https://github.com/MartijnvdLans/ProjectET/blob/main/unnamed%20(2).png?raw=true" WIDTH="200px">
 <img src="https://github.com/MartijnvdLans/ProjectET/blob/main/unnamed%20(1).png?raw=true" WIDTH="200px">
