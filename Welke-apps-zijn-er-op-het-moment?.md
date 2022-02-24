@@ -23,7 +23,7 @@ Busuu had een hele fijne opbouw in lessen waar je begon met jezelf voorstellen i
 <img src="https://github.com/MartijnvdLans/ProjectET/blob/main/Busuu_Lessons.jpeg?raw=true" WIDTH="200px">
 <img src="https://github.com/MartijnvdLans/ProjectET/blob/main/Busuu_Question.jpeg?raw=true" WIDTH="200px">
 
-Als we kijken naar hoe de app van Busuu er uit ziet, zien we dat het er enorm strak uitziet. Het is erg duidelijk waar we zijn, en hoeveel ik nog moet leren. Daarnaast zien we in de vraag van les 1 ook een makkelijke inkomende vraag, wat niet meteen te gekmakend is.
+Als we kijken naar hoe de app van Busuu er uit ziet, zien we dat het er enorm strak uitziet. Het is erg duidelijk waar we zijn, en hoeveel ik nog moet leren. Daarnaast zien we in de vraag van les 1 ook een makkelijke inkomende vraag, wat niet meteen te gek makend is.
 
 ### Babbel
 
