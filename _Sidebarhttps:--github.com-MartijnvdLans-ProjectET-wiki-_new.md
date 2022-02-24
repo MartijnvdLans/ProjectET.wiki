@@ -23,9 +23,9 @@
 # Design Rationale
 
 * [Inleiding](https://github.com/MartijnvdLans/ProjectET/wiki/Inleiding)
+* [Concept](https://github.com/MartijnvdLans/ProjectET/wiki/Het-concept)
 * [Onderzoek, Deelvragen en Uitkomsten](https://github.com/MartijnvdLans/ProjectET/wiki/Onderzoek,-Deelvragen-en-Uitkomsten)
 * [Technische conclusies VR](https://github.com/MartijnvdLans/ProjectET/wiki/Technische-conclusies-VR)
-* [Concept](https://github.com/MartijnvdLans/ProjectET/wiki/Het-concept)
 * [Prototype](https://github.com/MartijnvdLans/ProjectET/wiki/Prototype)
 * [Conclusie](https://github.com/MartijnvdLans/ProjectET/wiki/Conclusie)
 * [Reflectie](https://github.com/MartijnvdLans/ProjectET/wiki/Reflectie)
