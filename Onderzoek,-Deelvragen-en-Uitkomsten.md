@@ -1,6 +1,9 @@
 ## Waarom moeite met talen leren?
 
-rsgergswe
+Als we kijken naar de groei van een brein zien we dat baby's, kleuters en peuters hun hersenen beschikken over pasticiteit, wat er voor zorgt dat ze veel nieuwe informatie opnemen. Zodra je de pubertijd in gaat wordt dit stabieler, waardoor er meer informatie vast word gehouden en leren dus een stuk lastiger gaat. Het gevolg hiervan is dat we talen die niet lijken op de moedertaal, kunnen worden gezien als lastig om te leren. Stabiliteit in onze hersenen zorgen er voor dat onbekende klanken, zoals deze in het japans, lastig zijn om te herkenen. Onze breinen zijn er eenmaal niet aan gewend. Daarnaast kost het leren van een taal enorm veel tijd. 
+
+Een veel voorkomend probleem wanneer mensen een taal willen leren is dat ze veel ste snel gaan. Zo willen ze vaak te veel informatie verwerken in een korte tijd. 1 van de tips die babel, een talenschool, dan ook geeft is om in 1 sessie niet meer dan 10 woorden te leren, of je krijgt te veel informatie in één keer.
+
 
 ## Welke apps zijn er op het moment?
 
