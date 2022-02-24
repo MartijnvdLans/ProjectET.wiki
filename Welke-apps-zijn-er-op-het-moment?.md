@@ -24,7 +24,7 @@ Had een best logische opbouw en was vergelijkbaar met Busuu. Babbel had alleen e
 <img src="https://github.com/MartijnvdLans/ProjectET/blob/main/mondly.jpg?raw=true" WIDTH="600px">
 
 
-De enige VR app die in de oculus store staat is **Mondly** en is gebaseerd op  situaties. Je hebt NPC's die een gesprek met je aan gaan en je moet keuzes maken. Ik heb het door geldgebrek helaas zelf niet kunnen testen in verband met de prijs van de applicatie.
+De enige VR app die in de oculus store staat is **Mondly** en is gebaseerd op  situaties. Je hebt NPC's die een gesprek met je aan gaan en je moet keuzes maken. Mondly werkt net als een filmpje dat je zou krijgen op school voor een luistertoets. De NPC vraagt je wat, jij geeft het correcte antwoord door 1 van de 3 opties te selecteren.
 
 <img src="https://github.com/MartijnvdLans/ProjectET/blob/main/mondly-2.jpg?raw=true" WIDTH="600px">
 <img src="https://github.com/MartijnvdLans/ProjectET/blob/main/MondlyVRQuest_1.png?raw=true" WIDTH="600px">
