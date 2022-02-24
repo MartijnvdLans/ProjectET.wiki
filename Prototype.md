@@ -1,5 +1,3 @@
-## Hoe is het geworden?
-
 ### Het VR prototype
 
 Uiteindelijk bestaat mijn prototype uit 3 delen, een sfeerimpressie van de zero state, een sfeerimpressie van de wereld na een paar lessen en een kleine interactieve les.
