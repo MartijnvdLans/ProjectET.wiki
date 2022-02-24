@@ -12,9 +12,10 @@ DuoLingo vond ik een hele aparte manier hebben van beginnen met de taal. Je begi
 
 Busuu had een hele fijne opbouw in lessen waar je begon met jezelf voorstellen in ons romijnse alfabet, wat super fijn was om te leren. Waar Busuu net iets beter in was dan Babbel is dat je ook opdrachten maakte die werden beoordeeld door native speakers. Mijn opdrachten werden dan ook nagekeken door Japanners en ik kon juist weer nakijken voor mensen die Nederlands of Engels probeerde te leren.
 
+
 ### Babbel
 
-Had een best logische opbouw en was vergelijkbaar met Busuu.
+Had een best logische opbouw en was vergelijkbaar met Busuu. Het nakijken van lessen was hier wat minder duidelijk.
 
 ### Mondly
 
