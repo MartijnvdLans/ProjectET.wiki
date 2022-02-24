@@ -12,7 +12,7 @@ Busuu had een hele fijne opbouw in lessen waar je begon met jezelf voorstellen i
 
 ### Babbel
 
-Had een best logische opbouw en was vergelijkbaar met Busuu. Babbel had alleen een iets onduidelijkere manier van elkaars opdrachten beoordelen. Deze app werd naar mijn idee ook meer gebruikt voor de standaard talen, zoals engels, spaans, frans, italiaans etc.
+Had een best logische opbouw en was vergelijkbaar met Busuu. Babbel had alleen een iets onduidelijkere manier van elkaars opdrachten beoordelen. Deze app werd naar mijn idee ook meer gebruikt voor de standaard talen, zoals engels, spaans, frans, italiaans etc. Japans was dan ook niet te vinden als 1 van de leerbare talen.
 
 <img src="https://github.com/MartijnvdLans/ProjectET/blob/main/unnamed.png?raw=true" WIDTH="200px">
 <img src="https://github.com/MartijnvdLans/ProjectET/blob/main/unnamed%20(2).png?raw=true" WIDTH="200px">
