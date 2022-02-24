@@ -5,6 +5,7 @@
 
 ## Onderzoek
 * [Welke apps zijn er op het moment?](https://github.com/MartijnvdLans/ProjectET/wiki/Welke-apps-zijn-er-op-het-moment%3F)
+* [Waarom moeite met talen leren?](https://github.com/MartijnvdLans/ProjectET/wiki/Waarom-moeite-met-talen-leren%3F)
 
 ## Technische Deelvragen
 * [Hoe sluit je een VR (Quest 1) aan op de laptop](https://github.com/MartijnvdLans/ProjectET/wiki/Hoe-sluit-je-een-VR-(Quest-1)-aan-op-de-laptop)
