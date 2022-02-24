@@ -12,6 +12,10 @@ Busuu had een hele fijne opbouw in lessen waar je begon met jezelf voorstellen i
 
 Had een best logische opbouw en was vergelijkbaar met Busuu.
 
+### Mondly
+
+Mondly is de enige taal applicatie die te vinden is in de oculus store. Deze app maakt gebruik van real life situaties waar je de talen nodig kan hebben. Wat vet is aan deze applicatie is dat het, net als mijn idee, gebruik maakt van 3d modellen. Het enige wat wel jammer is aan Mondly is dat het heel beperkt is doordat deze gesprekken de enige lesoptie is.
+
 ## Conclusie
 
 Uiteindelijk heb ik gekozen om een Lesplan te maken met behulp van de lessen van Busuu, omdat deze voor mij het meest logisch leken voor een beginner. Mondly zou ik hebben gebruikt als voorbeeld voor een User Interface, maar dit is helaas niet gelukt, maar hier vertel ik meer over in het kopje [prototype](https://github.com/MartijnvdLans/ProjectET/wiki/Prototype)
