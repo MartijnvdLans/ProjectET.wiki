@@ -6,9 +6,24 @@ Op de telefoon zijn er 3 goede apps die best bekend zijn. **DuoLingo, Babbel en 
 
 DuoLingo vond ik een hele aparte manier hebben van beginnen met de taal. Je begint net en moet zonder eerdere lessen gokken welke hiragana (あ) pas bij de juiste letter(greep). Na 1 les had ik het eigenlijk ook wel gezien en ben ik verder gegaan met de andere apps die ik kon.
 
+<img src="https://github.com/MartijnvdLans/ProjectET/blob/main/DuoLingo_Lessons.jpeg?raw=true" WIDTH="200px">
+<img src="https://github.com/MartijnvdLans/ProjectET/blob/main/DuoLingo_Question.jpeg?raw=true" WIDTH="200px">
+
+Zoal we boven op deze screeshots kunnen zien heeft het lessenplan van duolingo een onduidelijke interface, waar ik me enorm aan ergerde toen ik het gebruikte. Daarnaast zie je, zoals hiervoor toegelicht, dat de allereerste les meteen begint met klanken herkennen en hiragana (あ letters). Dit kan behoorlijk veel zijn voor iemand die net een nieuwe taal leert.
+
+Daarnaast heb ik het idee dat Duolingo goed is in Engels lessen, maar verder vooral hele goeie promotie heeft en daardoor zo bekend is geworden.
+
+<img src="https://github.com/MartijnvdLans/ProjectET/blob/main/DuoTiktok.jpeg?raw=true" WIDTH="200px">
+
 ### Busuu
 
 Busuu had een hele fijne opbouw in lessen waar je begon met jezelf voorstellen in ons romijnse alfabet, wat super fijn was om te leren. Waar Busuu net iets beter in was dan Babbel is dat je ook opdrachten maakte die werden beoordeeld door native speakers. Mijn opdrachten werden dan ook nagekeken door Japanners en ik kon juist weer nakijken voor mensen die Nederlands of Engels probeerde te leren.
+
+<img src="https://github.com/MartijnvdLans/ProjectET/blob/main/Busuu_Progress.jpeg?raw=true" WIDTH="200px">
+<img src="https://github.com/MartijnvdLans/ProjectET/blob/main/Busuu_Lessons.jpeg?raw=true" WIDTH="200px">
+<img src="https://github.com/MartijnvdLans/ProjectET/blob/main/Busuu_Question.jpeg?raw=true" WIDTH="200px">
+
+Als we kijken naar hoe de app van Busuu er uit ziet, zien we dat het er enorm strak uitziet. Het is erg duidelijk waar we zijn, en hoeveel ik nog moet leren. Daarnaast zien we in de vraag van les 1 ook een makkelijke inkomende vraag, wat niet meteen te gekmakend is.
 
 ### Babbel
 
