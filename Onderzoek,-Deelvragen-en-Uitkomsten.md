@@ -1,4 +1,8 @@
-Om te kijken hoe ik de lessen wou toepassen heb ik een aantal mobiele apps geprobeerd om te kijken welke ik het fijnste vond om te verwerken voor een lesplan. 
+## Waarom moeite met talen leren?
+
+rsgergswe
+
+## Welke apps zijn er op het moment?
 
 ### DuoLingo
 
